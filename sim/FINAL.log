@@ -1,0 +1,22 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\Users\snara\OneDrive\Documents\NARAENDER\PERSONAL PROJECT\HARDWARE\analog-electronics-circuit-design-engineering\LTSPICE\FINAL.net
+Start Time: Tue Dec 22 11:21:16 2026
+Options:reltol=0.005 trtol=7 cshunt=1e-13
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.005
+trtol = 7
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+C:\Users\snara\OneDrive\Documents\NARAENDER\PERSONAL PROJECT\HARDWARE\analog-electronics-circuit-design-engineering\LTSPICE\FINAL.net
+C:\Users\snara\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\snara\OneDrive\Documents\NARAENDER\PERSONAL PROJECT\HARDWARE\analog-electronics-circuit-design-engineering\LTSPICE\CD4069UB.cir
+C:\Users\snara\OneDrive\Documents\NARAENDER\PERSONAL PROJECT\HARDWARE\analog-electronics-circuit-design-engineering\LTSPICE\LM339.lib
+C:\Users\snara\OneDrive\Documents\NARAENDER\PERSONAL PROJECT\HARDWARE\analog-electronics-circuit-design-engineering\LTSPICE\MCP6001.lib
+C:\Users\snara\OneDrive\Documents\NARAENDER\PERSONAL PROJECT\HARDWARE\analog-electronics-circuit-design-engineering\LTSPICE\SN74AHC00.cir
+
+Total elapsed time: 15.211 seconds.

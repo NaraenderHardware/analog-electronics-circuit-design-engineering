@@ -1,0 +1,18 @@
+# LTspice large binary outputs
+*.raw
+*.op.raw
+*.fft
+*.qraw
+sim/FINAL.raw
+sim/FINAL.op.raw
+
+# Keep schematic, log, and model files tracked
+!sim/FINAL.log
+!sim/*.asc
+!sim/models/*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
