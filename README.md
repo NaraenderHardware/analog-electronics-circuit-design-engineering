@@ -94,6 +94,17 @@ Full pin-by-pin tables and verification notes are documented in [hardware/pinout
 | PN2222 | NPN Transistor | Discrete output stage | Verify exact E-B-C package pinout before power-up |
 | BC557 | PNP Transistor | Discrete output stage | Verify exact E-B-C package pinout before power-up |
 
+## Datasheets
+
+Official manufacturer datasheet PDFs vendored under `docs/datasheets/`:
+- [LM324 (Texas Instruments)](docs/datasheets/LM324_TI.pdf)
+- [LM339 (Texas Instruments)](docs/datasheets/LM339_TI.pdf)
+- [SN74AHC00 (Texas Instruments)](docs/datasheets/SN74AHC00_TI.pdf)
+- [CD4069UB (Texas Instruments)](docs/datasheets/CD4069UB_TI.pdf)
+- [MCP6001 (Microchip)](docs/datasheets/MCP6001_Microchip.pdf)
+
+Unavailable via direct automated fetch (returned HTML instead of PDF; obtain manually from manufacturer site if needed): `PN2222`, `BC557`.
+
 ## Reproducibility and Simulation Notes
 
 - Open `sim/FINAL.asc` in LTspice with the workspace `sim/models/` folder accessible so local symbols and subcircuits resolve (`CD4069UB.asy`/`.cir`, `LM339.asy`/`.lib`, `MCP6001.asy`/`.lib`, `SN74AHC00.asy`/`.cir`).

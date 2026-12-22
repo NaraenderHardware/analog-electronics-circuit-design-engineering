@@ -66,3 +66,11 @@ This document provides pin-by-pin reference tables, power rail conventions, deco
 | PN2222 | NPN Transistor | Verify E-B-C pinout and current limits against datasheet |
 | BC557 | PNP Transistor | Verify E-B-C pinout and current limits against datasheet |
 | Speaker Load | 8 ohm, 0.5 W | Confirm dead-time and series current-limiting resistor before power-up |
+
+## 6. Vendored Official Datasheets
+- [LM324 (Texas Instruments)](../docs/datasheets/LM324_TI.pdf)
+- [LM339 (Texas Instruments)](../docs/datasheets/LM339_TI.pdf)
+- [SN74AHC00 (Texas Instruments)](../docs/datasheets/SN74AHC00_TI.pdf)
+- [CD4069UB (Texas Instruments)](../docs/datasheets/CD4069UB_TI.pdf)
+- [MCP6001 (Microchip)](../docs/datasheets/MCP6001_Microchip.pdf)
+- `PN2222` and `BC557`: direct automated download returned HTML from onsemi; verify manually via official manufacturer datasheet.
