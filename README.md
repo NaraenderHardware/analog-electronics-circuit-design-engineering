@@ -11,6 +11,8 @@ End-to-end analog electronics design, SPICE verification, and physical breadboar
 - [Laboratory Manual (PDF)](docs/MANUAL.pdf)
 - [Audio Demo](media/audio/AUDIO.m4a)
 - [Bill of Materials (BOM)](hardware/bom.md)
+- [Design Calculations](docs/design-calculations.md)
+- [Calculation Audit](docs/calculation-audit.md)
 - [Verification Notes](VERIFICATION_NOTES.md)
 
 ## System Architecture and Full Schematic
